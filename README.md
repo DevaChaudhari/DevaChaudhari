@@ -11,7 +11,7 @@
 <a href="mailto:devachaudhari22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://devachaudhari.github.io/Devendra-Portfolio/Devendra_Chaudhari_Resume.pdf"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
 
-**Adelaide, South Australia** · Open to AI, ML and data roles in Adelaide or remote
+**Adelaide, South Australia** · Open to AI, ML and data roles in Adelaide, remote, or anywhere in Australia (happy to relocate)
 
 </div>
 
@@ -33,9 +33,9 @@ I build AI agents and retrieval augmented generation systems that go from protot
 ## Featured projects
 
 ### [AustraliaJobSeeker AI](https://github.com/DevaChaudhari/AustraliaJobSeeker-AI) · [Live app](https://main.d1ffqg8xlvl7zp.amplifyapp.com/)
-A visa aware job search assistant for international students in Australia. SEEK has no visa filter, so a LangGraph pipeline searches SEEK, reads each full job ad, checks it against the user's visa (500, 485, 482 or PR), ranks jobs on visa fit and resume skill match, and generates tailored resumes and cover letters. Exposed as a FastAPI REST API, an A2A server and an MCP server, with LangSmith tracing, Docker, Kubernetes manifests and Cloud Run deployment.
+A visa aware job search assistant for international students in Australia. SEEK has no visa filter, so a LangGraph pipeline searches SEEK, reads each full job ad, checks it against the user's visa (500, 485, 482 or PR), ranks jobs on visa fit and resume skill match, and generates tailored resumes and cover letters. Exposed as a FastAPI REST API, an A2A server and an MCP server, with LangSmith tracing, Docker and Kubernetes manifests, deployed on Google Cloud Run and on AWS (ECR, ECS Fargate, ALB, CloudFront, Amplify).
 
-`Python` `LangGraph` `Playwright` `Groq` `FastAPI` `MCP` `A2A` `LangSmith` `Docker` `Kubernetes` `Cloud Run`
+`Python` `LangGraph` `Playwright` `Groq` `FastAPI` `MCP` `A2A` `LangSmith` `Docker` `Kubernetes` `Cloud Run` `AWS`
 
 ### [ProjectPilot AI (OmniAgent)](https://github.com/DevaChaudhari/ProjectPilot-AI) · [Live app](https://omniagent-ai-autonomous-multi-agent-system-y89sgqgnrycvy64yjpa.streamlit.app/)
 An autonomous project building agent. Give it an idea and a tech stack, and a LangGraph workflow plans the work, generates a runnable starter app, packages it as a zip and can push it straight to GitHub. FastAPI backend, Streamlit interface, Docker Compose, Kubernetes and a GitHub Actions workflow publishing images to GHCR.
@@ -46,6 +46,11 @@ An autonomous project building agent. Give it an idea and a tech stack, and a La
 Ask questions about any YouTube video in plain English. A four stage RAG pipeline with Google Gemini embeddings and FAISS gives under 500 ms semantic search across transcripts of 100K+ tokens.
 
 `LangChain` `Gemini` `FAISS` `Streamlit` `Docker` `Kubernetes`
+
+### CIFAR-10 Image Classification with CNNs
+Built and tuned convolutional neural networks in PyTorch to classify CIFAR-10 images grouped into 5 imbalanced classes, improving test accuracy from 74.4% to 75.5% with clearly better recall on the smaller classes.
+
+`Python` `PyTorch` `CNN` `Computer vision`
 
 ### [A2A Protocol Implementation](https://github.com/DevaChaudhari/A2A-Protocol-Implementation)
 A minimal, working Agent to Agent (A2A) workflow with the A2A Python SDK: a Greeting Agent server publishes its Agent Card and a client discovers and calls it.
@@ -95,7 +100,7 @@ A minimal, working Agent to Agent (A2A) workflow with the A2A Python SDK: a Gree
 
 ## Certifications
 
-- Microsoft Certified: Azure AI Engineer Associate (AI 102), Aug 2025
+- Microsoft Certified: Azure AI Engineer Associate (AI 102), Aug 2025, renewed Jun 2026
 - Microsoft Certified: Azure AI Fundamentals (AI 900), Aug 2025
 - Python Programming, Infosys, Sep 2023
 - Machine Learning, E Cell IIT Hyderabad, 2023
@@ -104,6 +109,6 @@ A minimal, working Agent to Agent (A2A) workflow with the A2A Python SDK: a Gree
 
 <div align="center">
 
-**Hiring for AI, ML or data in Adelaide or remote?** Let's talk: [devachaudhari22@gmail.com](mailto:devachaudhari22@gmail.com) · [Portfolio](https://devachaudhari.github.io/Devendra-Portfolio/)
+**Hiring for AI, ML or data in Adelaide, remote or anywhere in Australia?** Let's talk: [devachaudhari22@gmail.com](mailto:devachaudhari22@gmail.com) · [Portfolio](https://devachaudhari.github.io/Devendra-Portfolio/)
 
 </div>
