@@ -21,7 +21,7 @@
 
 I build AI agents and retrieval augmented generation systems that go from prototype to production. I'm an **AI Developer Intern at ExpertEase AI** in Adelaide and a **Master of Data Science (Artificial Intelligence)** student at **Flinders University**, where I hold the Go Beyond Excellence Scholarship.
 
-- **Now:** AI Developer Intern at ExpertEase AI, working on AI agent development
+- **Now:** AI Developer Intern at ExpertEase AI, implementing an agent harness for autonomous operations and evaluating self hosted LLMs on a chat and voice AI agent platform
 - **Before:** two years as a freelance AI engineer shipping RAG chatbots, autonomous agent systems and AI automation across 4+ client deployments
 - **Enterprise background:** Associate Engineer at L&T Technology Services, building Azure cloud applications and SQL Server data layers
 - **Research:** book chapter with Cambridge Scholars Publishing and a paper presented at ICATIA 24
@@ -37,7 +37,7 @@ A visa aware job search assistant for international students in Australia. SEEK 
 
 `Python` `LangGraph` `Playwright` `Groq` `FastAPI` `MCP` `A2A` `LangSmith` `Docker` `Kubernetes` `Cloud Run` `AWS`
 
-### [ProjectPilot AI (OmniAgent)](https://github.com/DevaChaudhari/ProjectPilot-AI) · [Live app](https://omniagent-ai-autonomous-multi-agent-system-y89sgqgnrycvy64yjpa.streamlit.app/)
+### [ProjectPilot AI](https://github.com/DevaChaudhari/ProjectPilot-AI) · [Live app](https://omniagent-ai-autonomous-multi-agent-system-y89sgqgnrycvy64yjpa.streamlit.app/)
 An autonomous project building agent. Give it an idea and a tech stack, and a LangGraph workflow plans the work, generates a runnable starter app, packages it as a zip and can push it straight to GitHub. FastAPI backend, Streamlit interface, Docker Compose, Kubernetes and a GitHub Actions workflow publishing images to GHCR.
 
 `LangGraph` `FastAPI` `Streamlit` `PyGithub` `Docker` `Kubernetes` `GitHub Actions`
@@ -47,10 +47,15 @@ Ask questions about any YouTube video in plain English. A four stage RAG pipelin
 
 `LangChain` `Gemini` `FAISS` `Streamlit` `Docker` `Kubernetes`
 
-### CIFAR-10 Image Classification with CNNs
+### [CIFAR-10 Image Classification with CNNs](https://github.com/DevaChaudhari/cifar10-cnn-image-classification)
 Built and tuned convolutional neural networks in PyTorch to classify CIFAR-10 images grouped into 5 imbalanced classes, improving test accuracy from 74.4% to 75.5% with clearly better recall on the smaller classes.
 
 `Python` `PyTorch` `CNN` `Computer vision`
+
+### [Insurance Premium Prediction API](https://github.com/DevaChaudhari/insurance-premium-prediction-fastapi)
+A machine learning API that predicts an insurance premium category (Low, Medium or High) from health, financial and demographic inputs. FastAPI backend with Pydantic v2 validation and computed features, a scikit learn multi class model, Docker, a health check endpoint and Swagger documentation.
+
+`FastAPI` `Pydantic` `scikit learn` `Docker`
 
 ### [A2A Protocol Implementation](https://github.com/DevaChaudhari/A2A-Protocol-Implementation)
 A minimal, working Agent to Agent (A2A) workflow with the A2A Python SDK: a Greeting Agent server publishes its Agent Card and a client discovers and calls it.
@@ -73,7 +78,7 @@ A minimal, working Agent to Agent (A2A) workflow with the A2A Python SDK: a Gree
 ## Tech stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,kubernetes,azure,gcp,mysql,git,github,vscode,pytorch,tensorflow&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,kubernetes,azure,gcp,git,github,vscode,pytorch&theme=dark" alt="Tech stack icons" />
 </div>
 
 <div align="center">
@@ -84,8 +89,6 @@ A minimal, working Agent to Agent (A2A) workflow with the A2A Python SDK: a Gree
 ![MCP](https://img.shields.io/badge/MCP-1C3C3C?style=flat-square)
 ![A2A](https://img.shields.io/badge/A2A-1C3C3C?style=flat-square)
 ![FAISS](https://img.shields.io/badge/FAISS-4285F4?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-6E56CF?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat-square)
 
