@@ -33,14 +33,14 @@ I build AI agents and retrieval augmented generation systems that go from protot
 ## Featured projects
 
 ### [AustraliaJobSeeker AI](https://github.com/DevaChaudhari/AustraliaJobSeeker-AI) · [Live app](https://main.d1ffqg8xlvl7zp.amplifyapp.com/)
-A visa aware job search assistant for international students in Australia. SEEK has no visa filter, so a LangGraph pipeline searches SEEK, reads each full job ad, checks it against the user's visa (500, 485, 482 or PR), ranks jobs on visa fit and resume skill match, and generates tailored resumes and cover letters. Exposed as a FastAPI REST API, an A2A server and an MCP server, with LangSmith tracing, Docker and Kubernetes manifests, deployed on Google Cloud Run and on AWS (ECR, ECS Fargate, ALB, CloudFront, Amplify).
+A visa aware job search assistant for international students in Australia. SEEK has no visa filter, so a LangGraph pipeline searches SEEK, reads each full job ad, checks it against the user's visa (500, 485, 482 or PR), ranks jobs on visa fit and resume skill match, and generates tailored resumes and cover letters. Exposed as a FastAPI REST API, an A2A server and an MCP server, with LangSmith tracing, Docker and Kubernetes manifests. Live on AWS as a serverless stack (Lambda container image with a Function URL, Amplify Hosting, ECR, CloudFormation, GitHub Actions with OIDC), after earlier deployments on Google Cloud Run and ECS Fargate.
 
-`Python` `LangGraph` `Playwright` `Groq` `FastAPI` `MCP` `A2A` `LangSmith` `Docker` `Kubernetes` `Cloud Run` `AWS`
+`Python` `LangGraph` `Playwright` `Groq` `FastAPI` `MCP` `A2A` `LangSmith` `Docker` `Kubernetes` `AWS Lambda` `Amplify` `Cloud Run`
 
-### [ProjectPilot AI](https://github.com/DevaChaudhari/ProjectPilot-AI) · [Live app](https://omniagent-ai-autonomous-multi-agent-system-y89sgqgnrycvy64yjpa.streamlit.app/)
-An autonomous project building agent. Give it an idea and a tech stack, and a LangGraph workflow plans the work, generates a runnable starter app, packages it as a zip and can push it straight to GitHub. FastAPI backend, Streamlit interface, Docker Compose, Kubernetes and a GitHub Actions workflow publishing images to GHCR.
+### [ProjectPilot AI](https://github.com/DevaChaudhari/ProjectPilot-AI) · [Live app](https://main.d12chaw25652ip.amplifyapp.com/)
+An autonomous project building agent. Give it an idea and a tech stack, and a LangGraph workflow plans the work, generates a runnable starter app, packages it as a zip and can push it straight to GitHub. FastAPI backend, Streamlit interface, Docker Compose, Kubernetes and a GitHub Actions workflow publishing images to GHCR. Live on AWS: the backend runs on Lambda as a container image and the web page is served by Amplify Hosting.
 
-`LangGraph` `FastAPI` `Streamlit` `PyGithub` `Docker` `Kubernetes` `GitHub Actions`
+`LangGraph` `FastAPI` `Streamlit` `PyGithub` `Docker` `Kubernetes` `GitHub Actions` `AWS Lambda`
 
 ### [YouTube RAG Chatbot](https://github.com/DevaChaudhari/YouTube-RAG-Chatbot) · [Live app](https://youtube-rag-chatbot-fq8fy6zy9vw2ohypqiztit.streamlit.app/)
 Ask questions about any YouTube video in plain English. A four stage RAG pipeline with Google Gemini embeddings and FAISS gives under 500 ms semantic search across transcripts of 100K+ tokens.
@@ -78,7 +78,7 @@ A minimal, working Agent to Agent (A2A) workflow with the A2A Python SDK: a Gree
 ## Tech stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,kubernetes,azure,gcp,git,github,vscode,pytorch&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,kubernetes,aws,azure,gcp,git,github,vscode,pytorch&theme=dark" alt="Tech stack icons" />
 </div>
 
 <div align="center">
