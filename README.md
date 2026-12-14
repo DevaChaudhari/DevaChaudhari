@@ -42,10 +42,10 @@ An autonomous project building agent. Give it an idea and a tech stack, and a La
 
 `LangGraph` `FastAPI` `Streamlit` `PyGithub` `Docker` `Kubernetes` `GitHub Actions` `AWS Lambda`
 
-### [YouTube RAG Chatbot](https://github.com/DevaChaudhari/YouTube-RAG-Chatbot) · [Live app](https://youtube-rag-chatbot-fq8fy6zy9vw2ohypqiztit.streamlit.app/)
-Ask questions about any YouTube video in plain English. A four stage RAG pipeline with Google Gemini embeddings and FAISS gives under 500 ms semantic search across transcripts of 100K+ tokens.
+### [YouTube RAG Chatbot](https://github.com/DevaChaudhari/YouTube-RAG-Chatbot) · [Live app](https://main.d1w8yip6y8rfuf.amplifyapp.com/)
+Ask questions about any YouTube video in plain English. A four stage RAG pipeline with Google Gemini embeddings and FAISS gives under 500 ms semantic search across transcripts of 100K+ tokens. Live on AWS: a FastAPI backend on Lambda with the web page on Amplify Hosting.
 
-`LangChain` `Gemini` `FAISS` `Streamlit` `Docker` `Kubernetes`
+`LangChain` `Gemini` `FAISS` `FastAPI` `Streamlit` `Docker` `Kubernetes` `AWS Lambda`
 
 ### [CIFAR-10 Image Classification with CNNs](https://github.com/DevaChaudhari/cifar10-cnn-image-classification)
 Built and tuned convolutional neural networks in PyTorch to classify CIFAR-10 images grouped into 5 imbalanced classes, improving test accuracy from 74.4% to 75.5% with clearly better recall on the smaller classes.
