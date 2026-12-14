@@ -108,6 +108,10 @@ A minimal, working Agent to Agent (A2A) workflow with the A2A Python SDK: a Gree
 - Python Programming, Infosys, Sep 2023
 - Machine Learning, E Cell IIT Hyderabad, 2023
 
+## How this profile is built
+
+![GitHub Profile README architecture](docs/architecture.png)
+
 <br>
 
 <div align="center">
